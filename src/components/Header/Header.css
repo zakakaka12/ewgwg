@@ -1,0 +1,151 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Manrope", sans-serif;
+}
+
+.overlayHeader {
+    background-color: rgba(27, 29, 34, 1);
+    height: 100vh;
+    padding-left: 375px;
+    padding-right: 375px;
+    padding-top: 67px;
+
+}
+
+.insint {
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.insint h3 {
+    font-weight: 700;
+    font-size: 24px;
+    color: white;
+}
+
+.navigation li {
+    list-style-type: none;
+    color: rgba(197, 197, 197, 1);
+}
+
+.navigation ul {
+    display: flex;
+    gap: 64px;
+    align-items: center;
+}
+
+.insint {
+    display: flex;
+}
+
+.firstSelect select{
+    background-color: transparent;
+    color: white;
+    border: none;
+    font-size: 16px;
+}
+
+.tooHead {
+    display: flex;
+    gap: 64px;
+    align-items: center;
+}
+
+.sooHeads {
+    display: flex;
+    gap: 120px;
+    align-items: center;
+}
+
+
+.firstSelect {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.firstSelect option{
+    color: black;
+    background-color: transparent;
+}
+
+.Longsl {
+    display: flex;
+    gap: 354px;
+}
+
+.LoLos {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.LoLos h1 {
+    color: white;
+    font-size: 45px;
+}
+
+.LoLos p {
+    color: rgba(177, 177, 177, 1);
+    font-weight: 300;
+    font-size: 16px;
+}
+
+.buton {
+    padding-top: 45px;
+    display: flex;
+    align-items: center;
+}
+
+.arrow{
+    position: relative;
+    right: 20px;
+}
+
+.readss {
+    background-color: transparent;
+    border:2px solid rgba(154, 131, 108, 1);
+    text-decoration: none;
+    color: rgba(154, 131, 108, 1);
+    padding: 23px 40px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.vloksq{
+    max-width: 1200px;
+    margin: 148px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.asosuil{
+    display: flex;
+    justify-content: space-between;
+}
+
+.asosuil h1{
+    font-size: 18px;
+    color: white;
+}
+
+
+.linKs{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 25px;
+}
+
+.linKs h2{
+    font-size: 22px;
+}

@@ -1,0 +1,67 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Manrope", sans-serif;
+}
+
+.sectionClassic {
+    background-color: rgba(27, 29, 34, 1);
+}
+
+.insClassic{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 100px;
+}
+
+.clockGlorb{
+    display: flex;
+    gap: 34px;
+    align-items: center;
+}
+
+.terib img{
+    width: 263px;
+    height: 263px;
+}
+
+.classicDiv{
+    max-width: 270px;
+}
+
+.classicDiv h3{
+    color: white;
+    font-size: 22px;
+    font-weight: 700;
+     max-width: 200px;
+     line-height: 36px;
+     padding-bottom: 10px;
+}
+
+.classicDiv p{
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 29px;
+    color: rgba(134, 134, 134, 1);
+    padding-bottom: 19px;
+}
+
+.classicDiv button{
+    background-color: transparent;
+    border:2px solid rgba(154, 131, 108, 1);
+    text-decoration: none;
+    color: rgba(154, 131, 108, 1);
+    padding: 15px 52px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.classicDiv div{
+    display: flex;
+    align-items: center;
+}
